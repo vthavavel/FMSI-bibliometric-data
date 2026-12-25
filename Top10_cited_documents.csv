@@ -1,0 +1,11 @@
+﻿Rank,Authors,Title,Year,Source,DOI,Total citations,Citations per year
+1,Hong et al.,SpectralGPT: Spectral remote sensing foundation model,2024,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/tpami.2024.3362475,853,284.3
+2,Liu et al.,RemoteCLIP: A vision language foundation model for remote sensing,2024,IEEE Transactions on Geoscience and Remote Sensing,10.1109/tgrs.2024.3390838,587,195.7
+3,Chen et al.,RSPrompter: Learning to prompt for remote sensing instance segmentation based on visual foundation model,2024,IEEE Transactions on Geoscience and Remote Sensing,10.1109/tgrs.2024.3356074,456,152.0
+4,Sun et al.,RingMo: A remote sensing foundation model with masked image modeling,2023,IEEE Transactions on Geoscience and Remote Sensing,10.1109/tgrs.2022.3194732,374,93.5
+5,Cui et al.,A survey on multimodal large language models for autonomous driving,2024,IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW),10.1109/wacvw60836.2024.00106,348,116.0
+6,Wang et al.,Advancing plain vision transformer toward remote sensing foundation model,2023,IEEE Transactions on Geoscience and Remote Sensing,10.1109/tgrs.2022.3222818,341,85.2
+7,Guo et al.,SkySense: A multi-modal remote sensing foundation model towards universal interpretation for Earth observation imagery,2024,IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR),10.1109/cvpr52733.2024.02613,302,100.7
+8,Zhang et al.,EarthGPT: A universal multimodal large language model for multisensor image comprehension in remote sensing domain,2024,IEEE Transactions on Geoscience and Remote Sensing,10.1109/tgrs.2024.3409624,245,81.7
+9,Wang et al.,HyperSIGMA: Hyperspectral intelligence comprehension foundation model,2025,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/tpami.2025.3557581,238,119.0
+10,Yan et al.,RingMo-SAM: A foundation model for segment anything in multimodal remote-sensing images,2023,IEEE Transactions on Geoscience and Remote Sensing,10.1109/tgrs.2023.3332219,164,41.0
