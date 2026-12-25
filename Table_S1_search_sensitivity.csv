@@ -1,0 +1,22 @@
+﻿No.,Title,First author,Source,Year,DOI,Status
+1,SpectralGPT: Spectral remote sensing foundation model,Hong DF,IEEE TPAMI,2024,10.1109/tpami.2024.3362475,Retrieved
+2,RemoteCLIP: A vision language foundation model for remote sensing,Liu F,IEEE TGRS,2024,10.1109/tgrs.2024.3390838,Retrieved
+3,RSPrompter: Learning to prompt for remote sensing instance segmentation based on visual foundation model,Chen KY,IEEE TGRS,2024,10.1109/tgrs.2024.3356074,Retrieved
+4,RingMo: A remote sensing foundation model with masked image modeling,Sun X,IEEE TGRS,2023,10.1109/tgrs.2022.3194732,Retrieved
+5,Advancing plain vision transformer toward remote sensing foundation model,Wang D,IEEE TGRS,2023,10.1109/tgrs.2022.3222818,Retrieved
+6,MTP: Advancing remote sensing foundation model via multitask pretraining,Wang D,IEEE JSTARS,2024,10.1109/jstars.2024.3408154,Retrieved
+7,A billion-scale foundation model for remote sensing images,Cha K,IEEE JSTARS,2026,10.1109/jstars.2024.3401772,Retrieved
+8,SkySense: A multi-modal remote sensing foundation model towards universal interpretation for Earth observation imagery,Guo X,CVPR,2024,10.1109/cvpr52733.2024.02613,Retrieved
+9,EarthGPT: A universal multimodal large language model for multisensor image comprehension in remote sensing domain,Zhang W,IEEE TGRS,2024,10.1109/tgrs.2024.3409624,Retrieved
+10,Towards geospatial foundation models via continual pretraining,Mendieta M,ICCV,2023,10.1109/iccv51070.2023.01541,Retrieved
+11,RingMo-SAM: A foundation model for segment anything in multimodal remote-sensing images,Yan ZY,IEEE TGRS,2023,10.1109/tgrs.2023.3332219,Retrieved
+12,Prithvi-EO-2.0: A versatile multitemporal foundation model for Earth observation applications,Szwarcman D,IEEE TGRS,2026,10.1109/tgrs.2025.3642610,Retrieved
+13,Foundation models for geospatial reasoning: Assessing the capabilities of large language models in understanding geometries and topological spatial relations,Ji YH,IJGIS,2025,10.1080/13658816.2025.2511227,Retrieved
+14,Vision foundation models in remote sensing: A survey,Lu SQ,IEEE GRSM,2025,10.1109/mgrs.2025.3541952,Retrieved
+15,Foundation models for remote sensing and Earth observation: A survey,Xiao AR,IEEE GRSM,2025,10.1109/mgrs.2025.3576766,Retrieved
+16,GeoChat: Grounded large vision-language model for remote sensing,Kuckreja K,CVPR,2024,,Not retrieved
+17,SkyEyeGPT: Unifying remote sensing vision-language tasks via instruction tuning with large language model,Zhan Y,ISPRS JPRS,2025,10.1016/j.isprsjprs.2025.01.020,Not retrieved
+18,The Segment Anything Model (SAM) for remote sensing applications: From zero to one shot,Osco LP,IJAEOG,2023,,Not retrieved
+19,Scale-MAE: A scale-aware masked autoencoder for multiscale geospatial representation learning,Reed CJ,ICCV,2023,,Not retrieved
+20,SatlasPretrain: A large-scale dataset for remote sensing image understanding,Bastani F,ICCV,2023,,Not retrieved
+21,Rethinking transformers pre-training for multi-spectral satellite imagery,Noman M,CVPR,2024,,Not retrieved
