@@ -1,0 +1,38 @@
+label	replace by
+foundation model	foundation models
+foundation-model	foundation models
+foundation-models	foundation models
+vision foundation model	vision foundation models
+visual foundation model	vision foundation models
+visual foundation models	vision foundation models
+large language model	large language models
+llm	large language models
+llms	large language models
+vision-language model	vision-language models
+vision language model	vision-language models
+vision language models	vision-language models
+vlm	vision-language models
+vlms	vision-language models
+multimodal large language model	multimodal large language models
+mllm	multimodal large language models
+mllms	multimodal large language models
+transformer	transformers
+vision transformer	vision transformers
+vit	vision transformers
+self supervised learning	self-supervised learning
+self-supervised	self-supervised learning
+remote-sensing	remote sensing
+remote sensing images	remote sensing
+remote sensing image	remote sensing
+deep-learning	deep learning
+deep neural networks	deep learning
+segment anything model	segment anything
+sam	segment anything
+training	
+visualization	
+adaptation models	
+computational modeling	
+data models	
+modeling	
+semantics	
+feature extraction	

@@ -1,0 +1,363 @@
+label	replace by
+china.;	china
+china.	china
+china;	china
+germany.;	germany
+germany.	germany
+germany;	germany
+singapore.;	singapore
+singapore.	singapore
+singapore;	singapore
+australia.;	australia
+australia.	australia
+australia;	australia
+italy.;	italy
+italy.	italy
+italy;	italy
+england.;	united kingdom
+england.	united kingdom
+england;	united kingdom
+england	united kingdom
+scotland.;	united kingdom
+scotland.	united kingdom
+scotland;	united kingdom
+scotland	united kingdom
+wales.;	united kingdom
+wales.	united kingdom
+wales;	united kingdom
+wales	united kingdom
+canada.;	canada
+canada.	canada
+canada;	canada
+japan.;	japan
+japan.	japan
+japan;	japan
+france.;	france
+france.	france
+france;	france
+south korea.;	south korea
+south korea.	south korea
+south korea;	south korea
+usa.;	usa
+usa.	usa
+usa;	usa
+united states.;	usa
+united states.	usa
+united states;	usa
+united states	usa
+india.;	india
+india.	india
+india;	india
+spain.;	spain
+spain.	spain
+spain;	spain
+netherlands.;	netherlands
+netherlands.	netherlands
+netherlands;	netherlands
+switzerland.;	switzerland
+switzerland.	switzerland
+switzerland;	switzerland
+sweden.;	sweden
+sweden.	sweden
+sweden;	sweden
+norway.;	norway
+norway.	norway
+norway;	norway
+denmark.;	denmark
+denmark.	denmark
+denmark;	denmark
+finland.;	finland
+finland.	finland
+finland;	finland
+belgium.;	belgium
+belgium.	belgium
+belgium;	belgium
+austria.;	austria
+austria.	austria
+austria;	austria
+brazil.;	brazil
+brazil.	brazil
+brazil;	brazil
+russia.;	russia
+russia.	russia
+russia;	russia
+saudi arabia.;	saudi arabia
+saudi arabia.	saudi arabia
+saudi arabia;	saudi arabia
+united arab emirates.;	united arab emirates
+united arab emirates.	united arab emirates
+united arab emirates;	united arab emirates
+qatar.;	qatar
+qatar.	qatar
+qatar;	qatar
+egypt.;	egypt
+egypt.	egypt
+egypt;	egypt
+iran.;	iran
+iran.	iran
+iran;	iran
+turkey.;	turkey
+turkey.	turkey
+turkey;	turkey
+pakistan.;	pakistan
+pakistan.	pakistan
+pakistan;	pakistan
+malaysia.;	malaysia
+malaysia.	malaysia
+malaysia;	malaysia
+taiwan.;	taiwan
+taiwan.	taiwan
+taiwan;	taiwan
+hong kong.;	hong kong
+hong kong.	hong kong
+hong kong;	hong kong
+israel.;	israel
+israel.	israel
+israel;	israel
+portugal.;	portugal
+portugal.	portugal
+portugal;	portugal
+poland.;	poland
+poland.	poland
+poland;	poland
+greece.;	greece
+greece.	greece
+greece;	greece
+ireland.;	ireland
+ireland.	ireland
+ireland;	ireland
+new zealand.;	new zealand
+new zealand.	new zealand
+new zealand;	new zealand
+mexico.;	mexico
+mexico.	mexico
+mexico;	mexico
+south africa.;	south africa
+south africa.	south africa
+south africa;	south africa
+vietnam.;	vietnam
+vietnam.	vietnam
+vietnam;	vietnam
+thailand.;	thailand
+thailand.	thailand
+thailand;	thailand
+indonesia.;	indonesia
+indonesia.	indonesia
+indonesia;	indonesia
+czech republic.;	czech republic
+czech republic.	czech republic
+czech republic;	czech republic
+peoples r china.;	china
+peoples r china.	china
+peoples r china;	china
+peoples r china	china
+al usa	usa
+al usa.;	usa
+al usa.	usa
+al usa;	usa
+ak usa	usa
+ak usa.;	usa
+ak usa.	usa
+ak usa;	usa
+az usa	usa
+az usa.;	usa
+az usa.	usa
+az usa;	usa
+ar usa	usa
+ar usa.;	usa
+ar usa.	usa
+ar usa;	usa
+ca usa	usa
+ca usa.;	usa
+ca usa.	usa
+ca usa;	usa
+co usa	usa
+co usa.;	usa
+co usa.	usa
+co usa;	usa
+ct usa	usa
+ct usa.;	usa
+ct usa.	usa
+ct usa;	usa
+de usa	usa
+de usa.;	usa
+de usa.	usa
+de usa;	usa
+dc usa	usa
+dc usa.;	usa
+dc usa.	usa
+dc usa;	usa
+fl usa	usa
+fl usa.;	usa
+fl usa.	usa
+fl usa;	usa
+ga usa	usa
+ga usa.;	usa
+ga usa.	usa
+ga usa;	usa
+hi usa	usa
+hi usa.;	usa
+hi usa.	usa
+hi usa;	usa
+id usa	usa
+id usa.;	usa
+id usa.	usa
+id usa;	usa
+il usa	usa
+il usa.;	usa
+il usa.	usa
+il usa;	usa
+in usa	usa
+in usa.;	usa
+in usa.	usa
+in usa;	usa
+ia usa	usa
+ia usa.;	usa
+ia usa.	usa
+ia usa;	usa
+ks usa	usa
+ks usa.;	usa
+ks usa.	usa
+ks usa;	usa
+ky usa	usa
+ky usa.;	usa
+ky usa.	usa
+ky usa;	usa
+la usa	usa
+la usa.;	usa
+la usa.	usa
+la usa;	usa
+me usa	usa
+me usa.;	usa
+me usa.	usa
+me usa;	usa
+md usa	usa
+md usa.;	usa
+md usa.	usa
+md usa;	usa
+ma usa	usa
+ma usa.;	usa
+ma usa.	usa
+ma usa;	usa
+mi usa	usa
+mi usa.;	usa
+mi usa.	usa
+mi usa;	usa
+mn usa	usa
+mn usa.;	usa
+mn usa.	usa
+mn usa;	usa
+ms usa	usa
+ms usa.;	usa
+ms usa.	usa
+ms usa;	usa
+mo usa	usa
+mo usa.;	usa
+mo usa.	usa
+mo usa;	usa
+mt usa	usa
+mt usa.;	usa
+mt usa.	usa
+mt usa;	usa
+ne usa	usa
+ne usa.;	usa
+ne usa.	usa
+ne usa;	usa
+nv usa	usa
+nv usa.;	usa
+nv usa.	usa
+nv usa;	usa
+nh usa	usa
+nh usa.;	usa
+nh usa.	usa
+nh usa;	usa
+nj usa	usa
+nj usa.;	usa
+nj usa.	usa
+nj usa;	usa
+nm usa	usa
+nm usa.;	usa
+nm usa.	usa
+nm usa;	usa
+ny usa	usa
+ny usa.;	usa
+ny usa.	usa
+ny usa;	usa
+nc usa	usa
+nc usa.;	usa
+nc usa.	usa
+nc usa;	usa
+nd usa	usa
+nd usa.;	usa
+nd usa.	usa
+nd usa;	usa
+oh usa	usa
+oh usa.;	usa
+oh usa.	usa
+oh usa;	usa
+ok usa	usa
+ok usa.;	usa
+ok usa.	usa
+ok usa;	usa
+or usa	usa
+or usa.;	usa
+or usa.	usa
+or usa;	usa
+pa usa	usa
+pa usa.;	usa
+pa usa.	usa
+pa usa;	usa
+ri usa	usa
+ri usa.;	usa
+ri usa.	usa
+ri usa;	usa
+sc usa	usa
+sc usa.;	usa
+sc usa.	usa
+sc usa;	usa
+sd usa	usa
+sd usa.;	usa
+sd usa.	usa
+sd usa;	usa
+tn usa	usa
+tn usa.;	usa
+tn usa.	usa
+tn usa;	usa
+tx usa	usa
+tx usa.;	usa
+tx usa.	usa
+tx usa;	usa
+ut usa	usa
+ut usa.;	usa
+ut usa.	usa
+ut usa;	usa
+vt usa	usa
+vt usa.;	usa
+vt usa.	usa
+vt usa;	usa
+va usa	usa
+va usa.;	usa
+va usa.	usa
+va usa;	usa
+wa usa	usa
+wa usa.;	usa
+wa usa.	usa
+wa usa;	usa
+wv usa	usa
+wv usa.;	usa
+wv usa.	usa
+wv usa;	usa
+wi usa	usa
+wi usa.;	usa
+wi usa.	usa
+wi usa;	usa
+wy usa	usa
+wy usa.;	usa
+wy usa.	usa
+wy usa;	usa
+pr usa	usa
+pr usa.;	usa
+pr usa.	usa
+pr usa;	usa
+ca 94305 usa	usa
+ca 94305 usa.;	usa
